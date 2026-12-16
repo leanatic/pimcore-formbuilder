@@ -21,7 +21,7 @@
     "typescript": "^5.3.3"
   },
   "dependencies": {
-    "@pimcore/studio-ui-bundle": "2026.3.3",
+    "@pimcore/studio-ui-bundle": "2026.4.0",
     "antd": "5.22.x",
     "react": "18.3.x",
     "react-dom": "18.3.x"
