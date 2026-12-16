@@ -18,12 +18,11 @@ namespace FormBuilderBundle\Migrations;
 use Doctrine\DBAL\Schema\Schema;
 use Doctrine\Migrations\AbstractMigration;
 use FormBuilderBundle\Tool\Install;
-use Pimcore\Bundle\CoreBundle\DependencyInjection\ContainerAwareInterface;
-use Pimcore\Bundle\CoreBundle\DependencyInjection\ContainerAwareTrait;
+use FormBuilderBundle\Tool\MigrationContainerTrait;
 
-final class Version20240819150642 extends AbstractMigration implements ContainerAwareInterface
+final class Version20240819150642 extends AbstractMigration
 {
-    use ContainerAwareTrait;
+    use MigrationContainerTrait;
 
     public function getDescription(): string
     {
@@ -32,7 +31,7 @@ final class Version20240819150642 extends AbstractMigration implements Container
 
     public function up(Schema $schema): void
     {
-        $installer = $this->container->get(Install::class);
+        $installer = $this->getContainer()->get(Install::class);
         $installer->updateTranslations();
 
         if ($schema->getTable('formbuilder_forms')->hasColumn('mailLayout')) {
