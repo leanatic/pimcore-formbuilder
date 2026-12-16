@@ -7,7 +7,7 @@
         window.alternativePluginExportPaths = {}
       }
 
-      window.pluginRemotes.formbuilder_studio_ui = "/bundles/formbuilder/build/473c11fa2410/static/js/remoteEntry.js"
+      window.pluginRemotes.formbuilder_studio_ui = "/bundles/formbuilder/build/17e1b42dfd07/static/js/remoteEntry.js"
 
       
     

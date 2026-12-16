@@ -1,0 +1,24 @@
+{
+  "entrypoints": {
+    "main": {
+      "js": [
+        "/bundles/formbuilder/build/17e1b42dfd07/static/js/782.46669336.js",
+        "/bundles/formbuilder/build/17e1b42dfd07/static/js/main.9ffa4a10.js"
+      ],
+      "css": []
+    },
+    "formbuilder_studio_ui": {
+      "js": [
+        "/bundles/formbuilder/build/17e1b42dfd07/static/js/async/__federation_expose_default_export.199e3298.js",
+        "/bundles/formbuilder/build/17e1b42dfd07/static/js/remoteEntry.js"
+      ],
+      "css": []
+    },
+    "exposeRemote": {
+      "js": [
+        "/bundles/formbuilder/build/17e1b42dfd07/exposeRemote.js"
+      ],
+      "css": []
+    }
+  }
+}
